@@ -1,0 +1,349 @@
+{
+  "private": true,
+  "retool": {
+    "app": {
+      "uuid": "3bea9f9e-6dae-11f1-9e9c-17ece124df0d",
+      "name": null,
+      "resourceReferencesByFile": {
+        "/backend/agents/chatWithAgent.ts": [
+          {
+            "name": "f38bf0b7-0f75-410f-9ba1-a99690f043ec",
+            "displayName": "Anthropic",
+            "type": "anthropic"
+          },
+          {
+            "name": "fea86db9-4d87-4205-9720-fa37aa6a2521",
+            "displayName": "retool_db",
+            "type": "retoolDb"
+          }
+        ],
+        "/backend/agents/getAgents.ts": [
+          {
+            "name": "fea86db9-4d87-4205-9720-fa37aa6a2521",
+            "displayName": "retool_db",
+            "type": "retoolDb"
+          }
+        ],
+        "/backend/agents/saveAgent.ts": [
+          {
+            "name": "fea86db9-4d87-4205-9720-fa37aa6a2521",
+            "displayName": "retool_db",
+            "type": "retoolDb"
+          }
+        ],
+        "/backend/appointments/getAppointments.ts": [
+          {
+            "name": "fea86db9-4d87-4205-9720-fa37aa6a2521",
+            "displayName": "retool_db",
+            "type": "retoolDb"
+          }
+        ],
+        "/backend/appointments/saveAppointment.ts": [
+          {
+            "name": "fea86db9-4d87-4205-9720-fa37aa6a2521",
+            "displayName": "retool_db",
+            "type": "retoolDb"
+          }
+        ],
+        "/backend/callLogs/getCallLogs.ts": [
+          {
+            "name": "fea86db9-4d87-4205-9720-fa37aa6a2521",
+            "displayName": "retool_db",
+            "type": "retoolDb"
+          }
+        ],
+        "/backend/communications/generateContent.ts": [
+          {
+            "name": "f38bf0b7-0f75-410f-9ba1-a99690f043ec",
+            "displayName": "Anthropic",
+            "type": "anthropic"
+          },
+          {
+            "name": "fea86db9-4d87-4205-9720-fa37aa6a2521",
+            "displayName": "retool_db",
+            "type": "retoolDb"
+          }
+        ],
+        "/backend/communications/getCommunications.ts": [
+          {
+            "name": "fea86db9-4d87-4205-9720-fa37aa6a2521",
+            "displayName": "retool_db",
+            "type": "retoolDb"
+          }
+        ],
+        "/backend/crm/getCrmData.ts": [
+          {
+            "name": "fea86db9-4d87-4205-9720-fa37aa6a2521",
+            "displayName": "retool_db",
+            "type": "retoolDb"
+          }
+        ],
+        "/backend/crm/saveContact.ts": [
+          {
+            "name": "fea86db9-4d87-4205-9720-fa37aa6a2521",
+            "displayName": "retool_db",
+            "type": "retoolDb"
+          }
+        ],
+        "/backend/dashboard/getDashboardData.ts": [
+          {
+            "name": "fea86db9-4d87-4205-9720-fa37aa6a2521",
+            "displayName": "retool_db",
+            "type": "retoolDb"
+          }
+        ],
+        "/backend/kernel/getKernelLogs.ts": [
+          {
+            "name": "fea86db9-4d87-4205-9720-fa37aa6a2521",
+            "displayName": "retool_db",
+            "type": "retoolDb"
+          }
+        ],
+        "/backend/kernel/processInquiry.ts": [
+          {
+            "name": "f38bf0b7-0f75-410f-9ba1-a99690f043ec",
+            "displayName": "Anthropic",
+            "type": "anthropic"
+          },
+          {
+            "name": "fea86db9-4d87-4205-9720-fa37aa6a2521",
+            "displayName": "retool_db",
+            "type": "retoolDb"
+          }
+        ],
+        "/backend/knowledge/getKnowledgeBase.ts": [
+          {
+            "name": "fea86db9-4d87-4205-9720-fa37aa6a2521",
+            "displayName": "retool_db",
+            "type": "retoolDb"
+          }
+        ],
+        "/backend/knowledge/saveKnowledgeItem.ts": [
+          {
+            "name": "fea86db9-4d87-4205-9720-fa37aa6a2521",
+            "displayName": "retool_db",
+            "type": "retoolDb"
+          }
+        ],
+        "/backend/knowledge/saveSop.ts": [
+          {
+            "name": "fea86db9-4d87-4205-9720-fa37aa6a2521",
+            "displayName": "retool_db",
+            "type": "retoolDb"
+          }
+        ],
+        "/backend/knowledge/synthesizeBlueprint.ts": [
+          {
+            "name": "f38bf0b7-0f75-410f-9ba1-a99690f043ec",
+            "displayName": "Anthropic",
+            "type": "anthropic"
+          },
+          {
+            "name": "fea86db9-4d87-4205-9720-fa37aa6a2521",
+            "displayName": "retool_db",
+            "type": "retoolDb"
+          }
+        ],
+        "/backend/settings/getSettings.ts": [
+          {
+            "name": "fea86db9-4d87-4205-9720-fa37aa6a2521",
+            "displayName": "retool_db",
+            "type": "retoolDb"
+          }
+        ],
+        "/backend/settings/updateSettings.ts": [
+          {
+            "name": "fea86db9-4d87-4205-9720-fa37aa6a2521",
+            "displayName": "retool_db",
+            "type": "retoolDb"
+          }
+        ],
+        "/backend/tasks/getTasks.ts": [
+          {
+            "name": "fea86db9-4d87-4205-9720-fa37aa6a2521",
+            "displayName": "retool_db",
+            "type": "retoolDb"
+          }
+        ],
+        "/backend/tasks/saveTask.ts": [
+          {
+            "name": "fea86db9-4d87-4205-9720-fa37aa6a2521",
+            "displayName": "retool_db",
+            "type": "retoolDb"
+          }
+        ],
+        "/backend/time/clockAction.ts": [
+          {
+            "name": "fea86db9-4d87-4205-9720-fa37aa6a2521",
+            "displayName": "retool_db",
+            "type": "retoolDb"
+          }
+        ],
+        "/backend/time/getTimeData.ts": [
+          {
+            "name": "fea86db9-4d87-4205-9720-fa37aa6a2521",
+            "displayName": "retool_db",
+            "type": "retoolDb"
+          }
+        ],
+        "/backend/user.d.ts": [],
+        "/backend/email/composeEmail.ts": [
+          {
+            "name": "f38bf0b7-0f75-410f-9ba1-a99690f043ec",
+            "displayName": "Anthropic",
+            "type": "anthropic"
+          },
+          {
+            "name": "fea86db9-4d87-4205-9720-fa37aa6a2521",
+            "displayName": "retool_db",
+            "type": "retoolDb"
+          }
+        ],
+        "/backend/email/getEmailData.ts": [
+          {
+            "name": "fea86db9-4d87-4205-9720-fa37aa6a2521",
+            "displayName": "retool_db",
+            "type": "retoolDb"
+          }
+        ],
+        "/backend/finance/generateInvoice.ts": [
+          {
+            "name": "f38bf0b7-0f75-410f-9ba1-a99690f043ec",
+            "displayName": "Anthropic",
+            "type": "anthropic"
+          },
+          {
+            "name": "fea86db9-4d87-4205-9720-fa37aa6a2521",
+            "displayName": "retool_db",
+            "type": "retoolDb"
+          }
+        ],
+        "/backend/finance/getFinanceData.ts": [
+          {
+            "name": "fea86db9-4d87-4205-9720-fa37aa6a2521",
+            "displayName": "retool_db",
+            "type": "retoolDb"
+          }
+        ],
+        "/backend/finance/getProductsServices.ts": [
+          {
+            "name": "fea86db9-4d87-4205-9720-fa37aa6a2521",
+            "displayName": "retool_db",
+            "type": "retoolDb"
+          }
+        ],
+        "/backend/finance/saveInvoice.ts": [
+          {
+            "name": "fea86db9-4d87-4205-9720-fa37aa6a2521",
+            "displayName": "retool_db",
+            "type": "retoolDb"
+          }
+        ],
+        "/backend/finance/saveProductService.ts": [
+          {
+            "name": "fea86db9-4d87-4205-9720-fa37aa6a2521",
+            "displayName": "retool_db",
+            "type": "retoolDb"
+          }
+        ],
+        "/backend/market/analyzeMarket.ts": [
+          {
+            "name": "f38bf0b7-0f75-410f-9ba1-a99690f043ec",
+            "displayName": "Anthropic",
+            "type": "anthropic"
+          },
+          {
+            "name": "fea86db9-4d87-4205-9720-fa37aa6a2521",
+            "displayName": "retool_db",
+            "type": "retoolDb"
+          }
+        ],
+        "/backend/market/getMarketData.ts": [
+          {
+            "name": "fea86db9-4d87-4205-9720-fa37aa6a2521",
+            "displayName": "retool_db",
+            "type": "retoolDb"
+          }
+        ],
+        "/backend/people/generatePerformanceReview.ts": [
+          {
+            "name": "f38bf0b7-0f75-410f-9ba1-a99690f043ec",
+            "displayName": "Anthropic",
+            "type": "anthropic"
+          },
+          {
+            "name": "fea86db9-4d87-4205-9720-fa37aa6a2521",
+            "displayName": "retool_db",
+            "type": "retoolDb"
+          }
+        ],
+        "/backend/people/getPeopleData.ts": [
+          {
+            "name": "fea86db9-4d87-4205-9720-fa37aa6a2521",
+            "displayName": "retool_db",
+            "type": "retoolDb"
+          }
+        ],
+        "/backend/people/saveUser.ts": [
+          {
+            "name": "fea86db9-4d87-4205-9720-fa37aa6a2521",
+            "displayName": "retool_db",
+            "type": "retoolDb"
+          }
+        ],
+        "/backend/receptionist/getReceptionistData.ts": [
+          {
+            "name": "fea86db9-4d87-4205-9720-fa37aa6a2521",
+            "displayName": "retool_db",
+            "type": "retoolDb"
+          }
+        ],
+        "/backend/receptionist/handleVisitor.ts": [
+          {
+            "name": "f38bf0b7-0f75-410f-9ba1-a99690f043ec",
+            "displayName": "Anthropic",
+            "type": "anthropic"
+          },
+          {
+            "name": "fea86db9-4d87-4205-9720-fa37aa6a2521",
+            "displayName": "retool_db",
+            "type": "retoolDb"
+          }
+        ],
+        "/backend/sales/generateProposal.ts": [
+          {
+            "name": "f38bf0b7-0f75-410f-9ba1-a99690f043ec",
+            "displayName": "Anthropic",
+            "type": "anthropic"
+          },
+          {
+            "name": "fea86db9-4d87-4205-9720-fa37aa6a2521",
+            "displayName": "retool_db",
+            "type": "retoolDb"
+          }
+        ],
+        "/backend/sales/getSalesData.ts": [
+          {
+            "name": "fea86db9-4d87-4205-9720-fa37aa6a2521",
+            "displayName": "retool_db",
+            "type": "retoolDb"
+          }
+        ],
+        "/backend/system/getSystemStatus.ts": [
+          {
+            "name": "fea86db9-4d87-4205-9720-fa37aa6a2521",
+            "displayName": "retool_db",
+            "type": "retoolDb"
+          }
+        ],
+        "/backend/system/runIntegrityCheck.ts": [
+          {
+            "name": "fea86db9-4d87-4205-9720-fa37aa6a2521",
+            "displayName": "retool_db",
+            "type": "retoolDb"
+          }
+        ]
+      }
+    }
+  }
+}
